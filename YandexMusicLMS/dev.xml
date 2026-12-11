@@ -3,27 +3,15 @@
         <title lang="EN">yandex plugin repository</title>
     </details>
     <plugins>
-        <plugin name="yandex" version="0.797" minTarget="7.9" maxTarget="*">
+        <plugin name="yandex" version="0.798" minTarget="7.9" maxTarget="*">
             <title lang="EN">yandex</title>
             <desc lang="EN">A plugin to play Yandex Music on Lyrion Music Server (LMS).</desc>
             <category>musicservices</category>
-            <url>https://github.com/chernyshalexander/YandexMusicLMS/releases/download/v0.797/ym0797.zip</url>
+            <url>https://github.com/chernyshalexander/YandexMusicLMS/releases/download/v0.798/ym0798.zip</url>
             <link>https://github.com/chernyshalexander/YandexMusicLMS</link>
-            <sha>2f88f17606c16183dfa6c51a5ad0f4f9180e01d2</sha>
+            <sha>51682a6433605995258d30517882b13720a1a8e7</sha>
             <icon>https://chernyshalexander.github.io/YandexMusicLMS/yandex.png</icon>
             <creator>Alexander Chernysh</creator>
             <email>chernysh.a@gmail.com</email>
-         </plugin>
-            <plugin name="yandex" version="0.7971" minTarget="7.9" maxTarget="*">
-            <title lang="EN">yandex</title>
-            <desc lang="EN">A plugin to play Yandex Music on Lyrion Music Server (LMS).</desc>
-            <category>musicservices</category>
-            <url>https://github.com/chernyshalexander/YandexMusicLMS/releases/download/v0.7971/ym07971.zip</url>
-            <link>https://github.com/chernyshalexander/YandexMusicLMS</link>
-            <sha>c4aa474d2420dc8facedac8749af882cbedefed5</sha>
-            <icon>https://chernyshalexander.github.io/YandexMusicLMS/yandex.png</icon>
-            <creator>Alexander Chernysh</creator>
-            <email>chernysh.a@gmail.com</email>
-         </plugin>
     </plugins>
 </extensions>   
