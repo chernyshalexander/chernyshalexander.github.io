@@ -13,5 +13,6 @@
             <icon>https://chernyshalexander.github.io/YandexMusicLMS/yandex.png</icon>
             <creator>Alexander Chernysh</creator>
             <email>chernysh.a@gmail.com</email>
-    </plugins>
+       </plugin>
+    </plugins>   
 </extensions>   
