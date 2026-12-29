@@ -3,16 +3,17 @@
         <title lang="EN">yandex plugin repository</title>
     </details>
     <plugins>
-        <plugin name="yandex" version="0.798.3" minTarget="7.9" maxTarget="*">
+        <plugin name="yandex" version="0.798.4" minTarget="7.9" maxTarget="*">
             <title lang="EN">yandex</title>
             <desc lang="EN">A plugin to play Yandex Music on Lyrion Music Server (LMS).</desc>
             <category>musicservices</category>
-            <url>https://github.com/chernyshalexander/YandexMusicLMS/releases/download/v0.798.3/ym07983.zip</url>
+            <url>https://github.com/chernyshalexander/YandexMusicLMS/releases/download/v0.798.4/ym07984.zip</url>
             <link>https://github.com/chernyshalexander/YandexMusicLMS</link>
-            <sha>3fd4ebf04cf11b2d9fa763af07f7883046be3d83</sha>
+            <sha>adbf4225394da476859d6f124ad713bc54bb5ad1</sha>
             <icon>https://chernyshalexander.github.io/YandexMusicLMS/yandex.png</icon>
             <creator>Alexander Chernysh</creator>
             <email>chernysh.a@gmail.com</email>
        </plugin>
     </plugins>
 </extensions>   
+ 
